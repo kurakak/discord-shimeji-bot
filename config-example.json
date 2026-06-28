@@ -1,0 +1,8 @@
+{
+    "BOT1": {
+        "CLIENT_ID": "YOUR_CLIENT_ID",
+        "TOKEN": "YOUR_BOT_TOKEN"
+    },
+    "GUILD_ID": "YOUR_GUILD_ID",
+    "USE_GLOBAL_DEPLOY": false
+}
